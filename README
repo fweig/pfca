@@ -1,0 +1,13 @@
+Demo app for the Pattern Formation Cellular Automata.
+An extensive over overview of the gui is given in the included paper.
+
+Quickstart:
+
+* Install dependencies:
+    python3 -m pip PyQt5 numpy scipy
+
+* Run the app:
+    python3 -m pfca.gui
+
+* Run the cli:
+    python3 -m pfca.cli
